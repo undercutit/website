@@ -1,0 +1,347 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Undercut | Got a repair quote? Undercut it.</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28'%3E%3Crect width='28' height='28' rx='7' fill='%23C8F65A'/%3E%3Ccircle cx='10' cy='8.2' r='2.1' fill='%230E0F12'/%3E%3Ccircle cx='18' cy='8.2' r='2.1' fill='%230E0F12'/%3E%3Cpath d='M6.5 13 a7.5 7.5 0 0 0 15 0' stroke='%230E0F12' stroke-width='3.6' fill='none' stroke-linecap='round'/%3E%3Cpath d='M4.8 22.6 L23.2 15.4' stroke='%230E0F12' stroke-width='2.2' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="apple-touch-icon" href="/app-icon.png">
+<meta name="theme-color" content="#0E0F12">
+<meta property="og:title" content="Undercut | Got a repair quote? Undercut it.">
+<meta property="og:description" content="Free repair quote checks and trusted local mobile car Pros in Houston. Text (281) 940-4199.">
+<meta property="og:image" content="https://undercutit.com/og.png">
+<meta property="og:url" content="https://undercutit.com/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="description" content="Got a repair quote? Undercut it. Free repair quote checks, set-price mobile car service and vetted local Pros in Houston.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+html{-webkit-text-size-adjust:100%}
+/* VOICE occasion, a local service brand landing page, confident and friendly
+   IDEA a shop's repair estimate getting a lime slash through the inflated total
+   PICTURE a paper estimate card, total cut through, Undercut verdict sticker beside it
+   COLOUR charcoal ground, near-white ink, lime as the one loud colour, paper white for cards
+   TYPE Poppins 700/800 display + Inter text
+   LAYOUT laptop: headline left, estimate card right; phone: headline, card, buttons */
+:root{color-scheme:dark;--bg:#0E0F12;--bg2:#16181D;--line:#2A2D35;--ink:#F3F5EE;--mute:#A7ACB6;--lime:#C8F65A;--char:#0E0F12;--paper:#FBFBF7}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+html:not([lang=es]) .es,html[lang=es] .en{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+h1,h2,h3,.wm{font-family:Poppins,Inter,sans-serif;letter-spacing:-.02em;line-height:1.05;margin:0}
+.band{padding-block:clamp(40px,6vw,88px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1180px;margin:0 auto}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding-block:12px;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+body::before{content:"";position:fixed;top:0;left:0;right:0;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:6}
+.navin{max-width:1180px;margin:0 auto;display:flex;align-items:center;gap:20px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none}
+.logo svg{width:34px;height:34px;flex:none}
+.wm{font-weight:700;font-size:24px;letter-spacing:-.04em}
+.links{display:flex;gap:22px;margin-left:auto;font-size:15px;color:var(--mute)}
+.links a{text-decoration:none}
+.links a:hover{color:var(--ink)}
+.lang{display:flex;border:1.5px solid var(--line);border-radius:999px;padding:3px;flex:none}
+.lang button{font:600 14px Inter,sans-serif;border:0;background:none;color:var(--mute);padding:6px 11px;border-radius:999px;cursor:pointer;min-height:34px}
+.lang button[aria-pressed=true]{background:var(--ink);color:var(--char)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:999px;font-weight:600;text-decoration:none;font-size:16px;white-space:nowrap;transition:transform .15s}
+.btn:hover{transform:translateY(-1px)}
+.btn.lime{background:var(--lime);color:var(--char)}
+.btn.ghost{border:1.5px solid var(--line);color:var(--ink)}
+.btn.dark{background:var(--char);color:var(--lime)}
+.navbtn{min-height:40px;padding:0 16px;font-size:15px}
+.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(28px,5vw,72px);align-items:center}
+h1{font-size:clamp(44px,6.2vw,82px);font-weight:800}
+h1 span span{display:block}
+.lede{font-size:clamp(17px,1.6vw,20px);color:var(--mute);max-width:34em;margin:22px 0 28px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.num{font-size:15px;color:var(--mute);margin-top:14px}
+.num b{color:var(--ink);font-weight:600}
+.stage{position:relative;padding:24px 8px 8px;max-width:480px;margin-left:auto;width:100%}
+.est{background:var(--paper);color:#22242a;border-radius:14px;padding:24px 24px 20px;transform:rotate(-2.5deg);box-shadow:0 18px 40px -18px #000;font-size:15px}
+.est header{display:flex;justify-content:space-between;align-items:baseline;gap:12px;border-bottom:2px solid #22242a;padding-bottom:10px;margin-bottom:10px}
+.est header b{font-family:Poppins,sans-serif;font-size:18px}
+.est header small{color:#6b6f78;text-align:right}
+.row{display:flex;justify-content:space-between;gap:12px;padding:7px 0;border-bottom:1px dashed #d4d5cf}
+.row span:last-child{white-space:nowrap;font-variant-numeric:tabular-nums}
+.tot{position:relative;display:flex;justify-content:space-between;padding-top:12px;font-family:Poppins,sans-serif;font-weight:700;font-size:24px}
+.tot::after{content:"";position:absolute;left:-14px;right:-14px;top:58%;height:9px;background:var(--lime);border-radius:9px;transform:rotate(-7deg);box-shadow:0 0 0 2px var(--char)}
+.verdict{position:relative;margin:-18px 0 0 auto;background:var(--char);border:2px solid var(--lime);border-radius:16px;padding:14px 16px;width:min(270px,80%);transform:rotate(2deg);box-shadow:0 14px 30px -12px #000}
+.tag{display:inline-block;background:var(--lime);color:var(--char);font-weight:700;border-radius:999px;padding:2px 12px;font-size:14px}
+.verdict p{margin:8px 0 0;font-size:14px;line-height:1.4}
+.verdict p b{color:var(--lime)}
+.eg{font-size:13px;color:var(--mute);text-align:center;margin:12px 0 0}
+.sec h2{font-size:clamp(32px,4vw,48px);font-weight:700;max-width:17em}
+.sub{color:var(--mute);font-size:18px;max-width:38em;margin:14px 0 0}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:40px}
+.card{background:var(--bg2);border:1px solid var(--line);border-radius:18px;padding:24px}
+.ic{width:48px;height:48px;border-radius:14px;background:var(--lime);display:grid;place-items:center;margin-bottom:16px}
+.ic svg{width:26px;height:26px}
+h3{font-size:22px;font-weight:700;margin-bottom:8px}
+.card p{margin:0;color:var(--mute)}
+.tiers{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:20px;margin-top:40px}
+.tier{border-radius:20px;padding:28px;border:1px solid var(--line);background:var(--bg2)}
+.tier.main{border:2px solid var(--lime)}
+.tier .tag{margin-bottom:14px}
+.tier p{color:var(--mute);margin:0 0 16px}
+.jobs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:0;padding:0;list-style:none}
+.jobs li{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:12px 14px;font-weight:600;font-size:15px}
+.plain{margin:0;padding-left:18px;color:var(--mute)}
+.plain li{margin:6px 0}
+.ask{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,5vw,64px);align-items:center}
+.phone{background:var(--paper);color:#22242a;border-radius:28px;padding:18px;max-width:380px;margin:0 auto;box-shadow:0 18px 40px -18px #000}
+.phone .top{font-size:13px;color:#6b6f78;text-align:center;margin-bottom:12px}
+.msg{border-radius:16px;padding:10px 14px;margin:8px 0;font-size:15px;line-height:1.4;max-width:88%}
+.msg.them{background:#E7E8E3}
+.msg.us{background:var(--char);color:var(--ink);margin-left:auto}
+.msg.us b{color:var(--lime)}
+.photo{display:block;width:88%;height:auto;border-radius:12px;margin:8px 0}
+.askbtn{display:block;text-align:center;background:var(--lime);color:var(--char);font-weight:700;border-radius:12px;padding:10px;margin-top:10px;font-size:15px}
+.pro{background:var(--lime);color:var(--char)}
+.pro .sub{color:#2c3216}
+.proin{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:center}
+.perks{display:grid;gap:10px;margin:24px 0 0;padding:0;list-style:none}
+.perks li{display:flex;gap:10px;align-items:flex-start;font-size:16px}
+.perks li b{font-family:Poppins,sans-serif}
+.chk{flex:none;width:22px;height:22px;margin-top:1px}
+.prof{background:var(--char);color:var(--ink);border-radius:22px;padding:22px;box-shadow:0 20px 40px -20px #000}
+.ph{display:flex;gap:14px;align-items:center}
+.av{width:56px;height:56px;border-radius:16px;background:#2a2d35;display:grid;place-items:center;font:700 22px Poppins,sans-serif;color:var(--lime);flex:none}
+.ph h3{font-size:20px;margin:0}
+.ph small{color:var(--mute)}
+.badges{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0}
+.badges span{font-size:13px;border:1px solid var(--line);border-radius:999px;padding:3px 10px;color:var(--mute)}
+.svcrow{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:11px 0;border-top:1px solid var(--line);font-size:15px}
+.svcrow a{background:var(--lime);color:var(--char);text-decoration:none;font-weight:700;font-size:14px;border-radius:999px;padding:6px 14px;white-space:nowrap}
+.prof .eg{text-align:left;margin-top:12px}
+.faq{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 40px;margin-top:32px}
+details{border-bottom:1px solid var(--line);padding:18px 0}
+summary{cursor:pointer;font-weight:600;font-size:17px;list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--lime);font-size:22px;line-height:1}
+details[open] summary::after{content:"\2212"}
+details p{color:var(--mute);margin:10px 0 0}
+.close{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:24px;background:var(--bg2);border:1px solid var(--line);border-radius:24px;padding:clamp(24px,4vw,48px)}
+.close h2{font-size:clamp(30px,3.6vw,44px);font-weight:800}
+footer{border-top:1px solid var(--line);color:var(--mute);font-size:14px}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px;align-items:flex-start}
+.foot a{text-decoration:none}
+.foot a:hover{color:var(--ink)}
+.fcol{display:grid;gap:6px}
+@media(max-width:960px){.links{display:none}.lang{margin-left:auto}.hero,.proin,.ask,.tiers{grid-template-columns:minmax(0,1fr)}.grid3{grid-template-columns:minmax(0,1fr)}.faq{grid-template-columns:minmax(0,1fr)}.stage{margin:0 auto}}
+@media(max-width:600px){.navbtn{display:none}.hero .ctas .btn{flex:1 1 100%}.verdict{margin:-14px 12px 0 auto}.jobs{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+</style>
+
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="grin" viewBox="0 0 28 28"><rect width="28" height="28" rx="7" fill="#C8F65A"/><circle cx="10" cy="8.2" r="2.1" fill="#0E0F12"/><circle cx="18" cy="8.2" r="2.1" fill="#0E0F12"/><path d="M6.5 13 a7.5 7.5 0 0 0 15 0" stroke="#0E0F12" stroke-width="3.6" fill="none" stroke-linecap="round"/><path d="M4.8 22.6 L23.2 15.4" stroke="#0E0F12" stroke-width="2.2" stroke-linecap="round"/></symbol>
+  <symbol id="ok" viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="#0E0F12"/><path d="M7 12.5l3.2 3L17 9" stroke="#C8F65A" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+</svg>
+
+<nav>
+  <div class="navin">
+    <a class="logo" href="#top" aria-label="Undercut"><svg><use href="#grin"/></svg><span class="wm">undercut</span></a>
+    <div class="links">
+      <a href="#how"><span class="en">How it works</span><span class="es">Cómo funciona</span></a>
+      <a href="#services"><span class="en">Services</span><span class="es">Servicios</span></a>
+      <a href="#pros"><span class="en">For Pros</span><span class="es">Para técnicos</span></a>
+      <a href="#faq"><span class="en">FAQ</span><span class="es">Preguntas</span></a>
+    </div>
+    <div class="lang" role="group" aria-label="Language"><button id="b-en" aria-pressed="true">EN</button><button id="b-es" aria-pressed="false">ES</button></div>
+    <a class="btn lime navbtn" href="sms:+12819404199"><span class="en">Text us</span><span class="es">Escríbenos</span></a>
+  </div>
+</nav>
+
+<main id="top">
+  <section class="band">
+    <div class="wrap hero">
+      <div>
+        <h1><span class="en"><span>Got a repair quote?</span><span>Undercut it.</span></span><span class="es"><span>¿Te dieron un presupuesto?</span><span>Undercut it.</span></span></h1>
+        <p class="lede"><span class="en">Text us a photo of any repair quote and we'll tell you if it's fair, high, or one to skip. Free. Then book trusted local Pros for oil changes, glass, brakes and more, with the price set before they show up.</span><span class="es">Mándanos una foto de cualquier presupuesto de reparación y te decimos si es justo, caro o mejor no hacerlo. Gratis. Luego reserva técnicos locales de confianza para cambios de aceite, parabrisas, frenos y más, con el precio fijo antes de que lleguen.</span></p>
+        <div class="ctas">
+          <a class="btn lime" href="sms:+12819404199"><span class="en">Text a quote to check</span><span class="es">Manda tu presupuesto</span></a>
+          <a class="btn ghost" href="#services"><span class="en">See services</span><span class="es">Ver servicios</span></a>
+        </div>
+        <p class="num"><span class="en">Text</span><span class="es">Escribe al</span> <b>(281) 940-4199</b> · <span class="en">Houston area · English or Spanish</span><span class="es">Área de Houston · Inglés o español</span></p>
+      </div>
+      <div class="stage">
+        <div class="est">
+          <header><b><span class="en">Repair estimate</span><span class="es">Presupuesto</span></b><small><span class="en">Front brakes · 2019 Camry</span><span class="es">Frenos delanteros · Camry 2019</span></small></header>
+          <div class="row"><span><span class="en">Front brake pads</span><span class="es">Pastillas delanteras</span></span><span>$189.00</span></div>
+          <div class="row"><span><span class="en">Rotors, replace (2)</span><span class="es">Discos, reemplazo (2)</span></span><span>$258.00</span></div>
+          <div class="row"><span><span class="en">Labor, 2.0 hr</span><span class="es">Mano de obra, 2.0 h</span></span><span>$220.00</span></div>
+          <div class="row"><span><span class="en">Shop supplies fee</span><span class="es">Cargo por insumos</span></span><span>$42.00</span></div>
+          <div class="tot"><span>Total</span><span>$709.00</span></div>
+        </div>
+        <div class="verdict">
+          <span class="tag"><span class="en">Verdict: High</span><span class="es">Veredicto: Caro</span></span>
+          <p><span class="en">Labor runs long for this job, and similar brake jobs around Houston usually land well under this. <b>Ask for a line-by-line redo, or let us find you a better price.</b></span><span class="es">La mano de obra es alta para este trabajo y en Houston suele costar bastante menos. <b>Pide el desglose de nuevo, o deja que te busquemos un mejor precio.</b></span></p>
+        </div>
+        <p class="eg"><span class="en">Example quote for illustration</span><span class="es">Presupuesto de ejemplo</span></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="band sec" id="how">
+    <div class="wrap">
+      <h2><span class="en">Know before you pay. Takes about a minute.</span><span class="es">Infórmate antes de pagar. Toma un minuto.</span></h2>
+      <div class="grid3">
+        <div class="card">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#0E0F12" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="18" height="14" rx="3"/><circle cx="12" cy="13" r="3.5"/><path d="M8.5 6l1.5-2.5h4L15.5 6"/></svg></div>
+          <h3><span class="en">Snap the quote</span><span class="es">Toma la foto</span></h3>
+          <p><span class="en">Photo the estimate from any shop or dealer and text it to (281) 940-4199.</span><span class="es">Fotografía el presupuesto de cualquier taller o agencia y mándalo al (281) 940-4199.</span></p>
+        </div>
+        <div class="card">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#0E0F12" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"/><path d="M8.5 10.5l2.2 2 4.8-4.5"/></svg></div>
+          <h3><span class="en">Get a straight answer</span><span class="es">Respuesta clara</span></h3>
+          <p><span class="en">Fair, high, or skip, with what looks off and what to ask the shop. No charge, no pressure.</span><span class="es">Justo, caro o mejor no, con lo que no cuadra y qué preguntarle al taller. Sin costo, sin presión.</span></p>
+        </div>
+        <div class="card">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#0E0F12" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 15l2-5.5A2 2 0 0 1 6.9 8h10.2a2 2 0 0 1 1.9 1.5L21 15v3h-2.5M5.5 18H3v-3"/><circle cx="7.5" cy="18" r="2"/><circle cx="16.5" cy="18" r="2"/><path d="M9.5 18h5"/></svg></div>
+          <h3><span class="en">Book a Pro</span><span class="es">Reserva un técnico</span></h3>
+          <p><span class="en">Pick a vetted local Pro. Many come to your driveway or office, and you see the price before you book.</span><span class="es">Elige un técnico local verificado. Muchos van a tu casa u oficina, y ves el precio antes de reservar.</span></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band sec" id="services" style="padding-top:0">
+    <div class="wrap">
+      <h2><span class="en">Two ways to book</span><span class="es">Dos formas de reservar</span></h2>
+      <p class="sub"><span class="en">Starting in northwest Houston and growing from there.</span><span class="es">Empezamos en el noroeste de Houston y vamos creciendo.</span></p>
+      <div class="tiers">
+        <div class="tier main">
+          <span class="tag"><span class="en">Set price, paid through Undercut</span><span class="es">Precio fijo, pagas con Undercut</span></span>
+          <h3><span class="en">Everyday jobs</span><span class="es">Trabajos comunes</span></h3>
+          <p><span class="en">Jobs we can price up front. You pay one set price when you book, and the Pro gets paid when the job is done.</span><span class="es">Trabajos con precio claro desde el inicio. Pagas un precio fijo al reservar y el técnico cobra al terminar.</span></p>
+          <ul class="jobs">
+            <li><span class="en">Driveway oil change</span><span class="es">Cambio de aceite a domicilio</span></li>
+            <li><span class="en">Windshield chip repair</span><span class="es">Reparación de golpes en parabrisas</span></li>
+            <li><span class="en">Windshield replacement</span><span class="es">Cambio de parabrisas</span></li>
+            <li><span class="en">Brake pads and rotors</span><span class="es">Pastillas y discos de freno</span></li>
+            <li><span class="en">Battery swap</span><span class="es">Cambio de batería</span></li>
+            <li><span class="en">Filters and wipers</span><span class="es">Filtros y plumas</span></li>
+          </ul>
+        </div>
+        <div class="tier">
+          <span class="tag"><span class="en">Matched with a trusted shop</span><span class="es">Te conectamos con un taller</span></span>
+          <h3><span class="en">Bigger repairs</span><span class="es">Reparaciones mayores</span></h3>
+          <p><span class="en">Engine, transmission, AC, electrical and anything that needs a diagnosis first. We match you with a trusted shop and you settle the repair with them.</span><span class="es">Motor, transmisión, aire acondicionado, eléctrico y todo lo que necesita diagnóstico. Te conectamos con un taller de confianza y arreglas el pago con ellos.</span></p>
+          <ul class="plain">
+            <li><span class="en">Free quote check on whatever they find</span><span class="es">Revisión gratis de lo que te coticen</span></li>
+            <li><span class="en">Book a time by text</span><span class="es">Reserva tu cita por mensaje</span></li>
+            <li><span class="en">Shops competing for your job, coming soon</span><span class="es">Talleres compitiendo por tu trabajo, muy pronto</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band sec" style="padding-top:0">
+    <div class="wrap ask">
+      <div class="phone" aria-label="Example text conversation">
+        <div class="top"><span class="en">Undercut · during your oil change</span><span class="es">Undercut · durante tu cambio de aceite</span></div>
+        <div class="msg them"><span class="en">Your tech recommends new rear rotors for $240. Measured thickness: 9.6 mm. Minimum stamped on the rotor: 8.0 mm.</span><span class="es">Tu técnico recomienda discos traseros nuevos por $240. Grosor medido: 9.6 mm. Mínimo grabado en el disco: 8.0 mm.</span></div>
+        <svg class="photo" viewBox="0 0 300 130" aria-hidden="true"><defs><radialGradient id="rg" cx="40%" cy="35%" r="70%"><stop offset="0" stop-color="#d9dbde"/><stop offset="1" stop-color="#7d8187"/></radialGradient><linearGradient id="bgp" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4a4e56"/><stop offset="1" stop-color="#2b2e34"/></linearGradient></defs><rect width="300" height="130" fill="url(#bgp)"/><circle cx="105" cy="65" r="56" fill="url(#rg)"/><g fill="none" stroke="#6f7379" stroke-opacity=".55"><circle cx="105" cy="65" r="50"/><circle cx="105" cy="65" r="45"/><circle cx="105" cy="65" r="41"/><circle cx="105" cy="65" r="36"/></g><circle cx="105" cy="65" r="26" fill="#5d6168"/><circle cx="105" cy="65" r="9" fill="#22252a"/><g fill="#2b2e34"><circle cx="105" cy="49" r="3.2"/><circle cx="120.2" cy="60" r="3.2"/><circle cx="114.4" cy="78" r="3.2"/><circle cx="95.6" cy="78" r="3.2"/><circle cx="89.8" cy="60" r="3.2"/></g><rect x="150" y="58" width="142" height="12" rx="2" fill="#b9bcc1"/><rect x="154" y="26" width="6" height="44" fill="#b9bcc1"/><rect x="164" y="26" width="6" height="44" fill="#a3a6ab"/><rect x="196" y="28" width="86" height="28" rx="4" fill="#1d1f23"/><rect x="201" y="32" width="76" height="20" rx="2" fill="#c7d4b6"/><text x="239" y="47" text-anchor="middle" font-family="ui-monospace,Menlo,monospace" font-size="15" font-weight="700" fill="#1d1f23">9.6 mm</text><text x="12" y="122" font-family="Inter,sans-serif" font-size="11" fill="#d6d8dc">MIN TH 8.0 MM</text></svg>
+        <div class="askbtn"><span class="en">Is this needed?</span><span class="es">¿Es necesario?</span></div>
+        <div class="msg us"><span class="en"><b>Not yet.</b> 9.6 mm measured against an 8.0 mm minimum means there's still life left. Nothing extra gets added without your OK.</span><span class="es"><b>Todavía no.</b> 9.6 mm medidos contra un mínimo de 8.0 mm, así que todavía les queda vida. No se agrega nada sin tu aprobación.</span></div>
+      </div>
+      <div>
+        <h2><span class="en">No surprise add-ons. Ever.</span><span class="es">Sin cargos sorpresa. Nunca.</span></h2>
+        <p class="sub"><span class="en">Pros can't add work you didn't book. If a tech recommends something extra, you get their photo and price, tap "Is this needed?", and we give you an honest read before you say yes. If what they send doesn't settle it, we tell you we can't call it.</span><span class="es">Los técnicos no pueden agregar trabajos que no reservaste. Si te recomiendan algo extra, recibes su foto y precio, tocas "¿Es necesario?" y te damos una opinión honesta antes de que aceptes. Si con lo que mandan no se puede saber, te lo decimos.</span></p>
+        <p class="eg" style="text-align:left"><span class="en">Example conversation</span><span class="es">Conversación de ejemplo</span></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="band pro sec" id="pros">
+    <div class="wrap proin">
+      <div>
+        <h2><span class="en">Mechanics and glass techs: get booked, skip the ad spend.</span><span class="es">Mecánicos y técnicos de vidrio: consigue clientes sin pagar anuncios.</span></h2>
+        <p class="sub"><span class="en">Get your own Undercut profile, list your services, and take paid jobs near you. We bring the customers and handle the texts and payments.</span><span class="es">Ten tu propio perfil en Undercut, publica tus servicios y recibe trabajos pagados cerca de ti. Nosotros traemos clientes y manejamos los mensajes y pagos.</span></p>
+        <ul class="perks">
+          <li><svg class="chk"><use href="#ok"/></svg><span><b><span class="en">Your profile, your prices.</span><span class="es">Tu perfil, tus precios.</span></b> <span class="en">Show your services, area and photos.</span><span class="es">Muestra tus servicios, zona y fotos.</span></span></li>
+          <li><svg class="chk"><use href="#ok"/></svg><span><b><span class="en">Customers pay up front.</span><span class="es">El cliente paga por adelantado.</span></b> <span class="en">No chasing money after the job.</span><span class="es">No tienes que cobrar después.</span></span></li>
+          <li><svg class="chk"><use href="#ok"/></svg><span><b><span class="en">Paid within 2 business days.</span><span class="es">Cobras en 2 días hábiles.</span></b> <span class="en">Straight to your bank after each finished job, through Stripe.</span><span class="es">Directo a tu banco después de cada trabajo, por Stripe.</span></span></li>
+        </ul>
+        <div class="ctas" style="margin-top:26px">
+          <a class="btn dark" href="https://docs.google.com/forms/d/e/1FAIpQLSdXvuPNB1GiLsrcvQnSUILW2AUTgcplYdPIzdHGSLvn1--BIw/viewform"><span class="en">Apply to be an Undercut Pro</span><span class="es">Únete como técnico Undercut</span></a>
+        </div>
+      </div>
+      <div class="prof" aria-label="Sample Pro profile">
+        <div class="ph"><div class="av">SP</div><div><h3><span class="en">Sample Pro</span><span class="es">Técnico de ejemplo</span></h3><small><span class="en">Mobile mechanic · Tomball, Cypress, Spring</span><span class="es">Mecánico a domicilio · Tomball, Cypress, Spring</span></small></div></div>
+        <div class="badges"><span><span class="en">Insured</span><span class="es">Asegurado</span></span><span><span class="en">ID verified</span><span class="es">Identidad verificada</span></span><span><span class="en">Speaks Spanish</span><span class="es">Habla español</span></span></div>
+        <div class="svcrow"><span><span class="en">Synthetic oil change</span><span class="es">Cambio de aceite sintético</span></span><a href="#pros"><span class="en">Book</span><span class="es">Reservar</span></a></div>
+        <div class="svcrow"><span><span class="en">Front brake pads and rotors</span><span class="es">Pastillas y discos delanteros</span></span><a href="#pros"><span class="en">Book</span><span class="es">Reservar</span></a></div>
+        <div class="svcrow"><span><span class="en">Battery swap</span><span class="es">Cambio de batería</span></span><a href="#pros"><span class="en">Book</span><span class="es">Reservar</span></a></div>
+        <p class="eg"><span class="en">Sample profile. Reviews show after real jobs.</span><span class="es">Perfil de ejemplo. Las reseñas aparecen tras trabajos reales.</span></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="band sec" id="faq">
+    <div class="wrap">
+      <h2><span class="en">Questions</span><span class="es">Preguntas</span></h2>
+      <div class="faq">
+        <div>
+          <details open><summary><span class="en">Is the quote check really free?</span><span class="es">¿De verdad es gratis la revisión?</span></summary><p><span class="en">Yes. Text us the photo and you get our take at no cost, whether or not you book anything.</span><span class="es">Sí. Mándanos la foto y te damos nuestra opinión sin costo, reserves o no.</span></p></details>
+          <details><summary><span class="en">How do you know what's fair?</span><span class="es">¿Cómo saben qué es justo?</span></summary><p><span class="en">We compare your quote with typical Houston parts and labor pricing for that job on that vehicle, and flag anything that looks padded.</span><span class="es">Comparamos tu presupuesto con precios típicos de partes y mano de obra en Houston para ese trabajo y ese vehículo, y marcamos lo que parece inflado.</span></p></details>
+          <details><summary><span class="en">What areas do you cover?</span><span class="es">¿Qué zonas cubren?</span></summary><p><span class="en">We're starting in northwest Houston: Tomball, Cypress, Spring and The Woodlands. Text us your zip code.</span><span class="es">Empezamos en el noroeste de Houston: Tomball, Cypress, Spring y The Woodlands. Mándanos tu código postal.</span></p></details>
+        </div>
+        <div>
+          <details><summary><span class="en">Who does the work?</span><span class="es">¿Quién hace el trabajo?</span></summary><p><span class="en">Independent, insured local Pros we've checked out. Mobile Pros come to your driveway or parking lot.</span><span class="es">Técnicos locales independientes y asegurados que verificamos. Los móviles van a tu casa o estacionamiento.</span></p></details>
+          <details><summary><span class="en">How do I pay?</span><span class="es">¿Cómo pago?</span></summary><p><span class="en">For set-price jobs you pay through a secure link when you book. For bigger repairs you book through us and pay the shop directly for the repair.</span><span class="es">En trabajos de precio fijo pagas con un enlace seguro al reservar. En reparaciones mayores reservas con nosotros y le pagas la reparación directo al taller.</span></p></details>
+          <details><summary><span class="en">Is there an app?</span><span class="es">¿Hay una app?</span></summary><p><span class="en">It's on the way. For now everything happens by text, which is honestly faster.</span><span class="es">Ya viene. Por ahora todo es por mensaje de texto, que la verdad es más rápido.</span></p></details>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" style="padding-top:0">
+    <div class="wrap close">
+      <h2><span class="en">Got a quote in hand?<br>Send it over.</span><span class="es">¿Tienes un presupuesto?<br>Mándalo.</span></h2>
+      <div><a class="btn lime" href="sms:+12819404199"><span class="en">Text</span><span class="es">Escribe al</span> (281) 940-4199</a></div>
+    </div>
+  </section>
+</main>
+
+<footer class="band" style="padding-block:32px">
+  <div class="wrap foot">
+    <div class="fcol">
+      <a class="logo" href="#top"><svg><use href="#grin"/></svg><span class="wm" style="color:var(--ink)">undercut</span></a>
+      <span><span class="en">Houston's honest car care.</span><span class="es">Cuidado de autos honesto en Houston.</span></span>
+    </div>
+    <div class="fcol">
+      <span><span class="en">Text or call</span><span class="es">Texto o llamada</span> (281) 940-4199</span>
+      <a href="mailto:hello@undercutit.com">hello@undercutit.com</a>
+    </div>
+    <div class="fcol">
+      <a href="https://www.instagram.com/undercutit">Instagram</a>
+      <a href="https://www.tiktok.com/@undercutit">TikTok</a>
+      <a href="https://www.facebook.com/undercutit">Facebook</a>
+    </div>
+    <div class="fcol">
+      <span><span class="en">Terms · Privacy (coming soon)</span><span class="es">Términos · Privacidad (pronto)</span></span>
+      <span>© 2026 Undercut, <span class="en">a brand of</span><span class="es">una marca de</span> Simple Threads LLC</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+{
+  const root=document.documentElement;
+  const be=document.getElementById('b-en'),bs=document.getElementById('b-es');
+  function setLang(l){root.lang=l;be.setAttribute('aria-pressed',l==='en');bs.setAttribute('aria-pressed',l==='es');try{localStorage.setItem('uc-lang',l)}catch(e){}}
+  let start='en';
+  try{start=localStorage.getItem('uc-lang')||((navigator.language||'').toLowerCase().startsWith('es')?'es':'en')}catch(e){}
+  setLang(start);
+  be.addEventListener('click',()=>setLang('en'));
+  bs.addEventListener('click',()=>setLang('es'));
+}
+</script>
+
+</body>
+</html>
