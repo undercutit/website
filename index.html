@@ -37,7 +37,7 @@ nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:color-
 body::before{content:"";position:fixed;top:0;left:0;right:0;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:6}
 .navin{max-width:1180px;margin:0 auto;display:flex;align-items:center;gap:20px}
 .logo{display:flex;align-items:center;gap:10px;text-decoration:none}
-.logo svg{width:34px;height:34px;flex:none}
+.logo svg,.logo img{width:34px;height:34px;flex:none}
 .wm{font-weight:700;font-size:24px;letter-spacing:-.04em}
 .links{display:flex;gap:22px;margin-left:auto;font-size:15px;color:var(--mute)}
 .links a{text-decoration:none}
@@ -143,7 +143,7 @@ footer{border-top:1px solid var(--line);color:var(--mute);font-size:14px}
 
 <nav>
   <div class="navin">
-    <a class="logo" href="#top" aria-label="Undercut"><svg><use href="#grin"/></svg><span class="wm">undercut</span></a>
+    <a class="logo" href="#top" aria-label="Undercut"><img src="app-icon.png" alt="" width="34" height="34" style="border-radius:8px"><span class="wm">undercut</span></a>
     <div class="links">
       <a href="#how"><span class="en">How it works</span><span class="es">Cómo funciona</span></a>
       <a href="#services"><span class="en">Services</span><span class="es">Servicios</span></a>
@@ -310,7 +310,7 @@ footer{border-top:1px solid var(--line);color:var(--mute);font-size:14px}
 <footer class="band" style="padding-block:32px">
   <div class="wrap foot">
     <div class="fcol">
-      <a class="logo" href="#top"><svg><use href="#grin"/></svg><span class="wm" style="color:var(--ink)">undercut</span></a>
+      <a class="logo" href="#top"><img src="app-icon.png" alt="" width="34" height="34" style="border-radius:8px"><span class="wm" style="color:var(--ink)">undercut</span></a>
       <span><span class="en">Houston's honest car care.</span><span class="es">Cuidado de autos honesto en Houston.</span></span>
     </div>
     <div class="fcol">
